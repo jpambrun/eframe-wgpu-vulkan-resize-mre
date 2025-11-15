@@ -1,0 +1,13 @@
+[package]
+name = "vulkan-resize"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = { version = "0.33",default-features = false,  features = ["wgpu", "default_fonts"] }
+
+# Slow to open and hangs on resize
+wgpu = { version = "27.0",default-features = false, features = ["vulkan", "webgpu"] }
+
+# works
+# wgpu = { version = "27.0",default-features = false, features = ["dx12", "webgpu"] }
